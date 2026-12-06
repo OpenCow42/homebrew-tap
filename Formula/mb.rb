@@ -2,8 +2,8 @@ class Mb < Formula
   desc "Local document memory CLI for agents and tools"
   homepage "https://github.com/OpenCow42/metaBrain"
 
-  url "https://github.com/OpenCow42/metaBrain/releases/download/1.6.0/mb-1.6.0-macos-universal.zip"
-  sha256 "2c71741ec98d260376a8b4878a98e2524b2b846a8f1acf042f7bfa6cf5cd1189"
+  url "https://github.com/OpenCow42/metaBrain/releases/download/1.6.1/mb-1.6.1-macos-universal.zip"
+  sha256 "d982cafee495a4393e380404bbf207c5dce046cd9fcbe9968c1cfb30a91a7493"
   license "BSD-3-Clause"
 
   def install
