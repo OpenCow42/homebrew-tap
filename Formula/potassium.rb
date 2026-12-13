@@ -1,8 +1,8 @@
 class Potassium < Formula
   desc "Infomaniak suite command-line client"
   homepage "https://github.com/OpenCow42/tool-releases"
-  url "https://github.com/OpenCow42/tool-releases/releases/download/potassium-0.2.0/potassium-0.2.0-macos-universal.zip"
-  sha256 "e0a8445e4ce752ee39b99245368db54670b25627e7dcc137275c05952ecd7c37"
+  url "https://github.com/OpenCow42/tool-releases/releases/download/potassium-0.3.0/potassium-0.3.0-macos-universal.zip"
+  sha256 "8e47da31f669696e9bbed9c479eec5e7f8af7567d974f2b0b0d9c1b51be360df"
   license :cannot_represent
 
   def install
